@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  background: #f8faf6;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  color: #1f2d25;
+  background:
+    radial-gradient(circle at top left, rgba(255, 181, 143, 0.26), transparent 32rem),
+    linear-gradient(180deg, #f8faf6 0%, #eef7f1 52%, #fffaf6 100%);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.swiper-button-next,
+.swiper-button-prev {
+  color: #2f855a !important;
+}
+
+.swiper-button-next:hover,
+.swiper-button-prev:hover {
+  color: #166534 !important;
+}
+
+.recommendation-swiper .swiper-button-prev,
+.recommendation-swiper .swiper-button-next {
+  top: 96px !important;
+  transform: translateY(-50%);
+}
+
+.swiper-pagination-bullet-active {
+  background: #2f855a !important;
+}
+
+.recommendation-swiper .swiper-pagination {
+  bottom: 0 !important;
+}
