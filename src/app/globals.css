@@ -20,6 +20,24 @@ body {
   font-family: Arial, Helvetica, sans-serif;
 }
 
+.leaflet-container {
+  width: 100%;
+  height: 100%;
+}
+
+.directions-map,
+.directions-map .leaflet-container {
+  pointer-events: auto;
+}
+
+.directions-map .leaflet-container {
+  cursor: grab;
+}
+
+.directions-map .leaflet-container:active {
+  cursor: grabbing;
+}
+
 .swiper-button-next,
 .swiper-button-prev {
   color: #2f855a !important;
@@ -42,4 +60,48 @@ body {
 
 .recommendation-swiper .swiper-pagination {
   bottom: 0 !important;
+}
+
+.top-recommendations-swiper .swiper-button-prev,
+.top-recommendations-swiper .swiper-button-next {
+  top: 112px !important;
+  transform: translateY(-50%);
+}
+
+.top-recommendations-swiper .swiper-pagination {
+  position: relative !important;
+  bottom: auto !important;
+  margin-top: 24px !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  display: flex !important;
+  max-width: 220px !important;
+  flex-wrap: nowrap !important;
+  justify-content: flex-start !important;
+  align-items: center !important;
+  gap: 8px !important;
+  overflow-x: auto !important;
+  overflow-y: hidden !important;
+  padding: 6px 4px 10px !important;
+  white-space: nowrap;
+}
+
+.top-recommendations-swiper .swiper-pagination::-webkit-scrollbar {
+  height: 4px;
+}
+
+.top-recommendations-swiper .swiper-pagination::-webkit-scrollbar-thumb {
+  border-radius: 9999px;
+  background: #9ca3af;
+}
+
+.top-recommendations-swiper .swiper-pagination-bullet {
+  flex: 0 0 auto !important;
+  width: 10px !important;
+  height: 10px !important;
+  margin: 0 !important;
+}
+
+.top-recommendations-swiper .swiper-pagination-bullet-active {
+  background: #2f855a !important;
 }

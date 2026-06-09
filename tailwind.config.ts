@@ -13,6 +13,7 @@ const config: Config = {
           50: "#f2fbf5",
           100: "#dff5e8",
           500: "#3d9b63",
+          600: "#2f855a",
           700: "#247247"
         },
         peach: {

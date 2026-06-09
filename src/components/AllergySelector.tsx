@@ -23,12 +23,9 @@ export function AllergySelector({ allergenOptions, selectedAllergens, onChange }
   return (
     <section id="allergy-input" className="mx-auto w-full max-w-6xl px-5 py-14 sm:px-8">
       <div className="mb-7 max-w-3xl">
-        <p className="text-sm font-semibold uppercase tracking-[0.18em] text-leaf-700">Allergy Input</p>
-        <h2 className="mt-3 text-3xl font-bold text-slate-950 sm:text-4xl">Select your allergens</h2>
-        <p className="mt-3 text-base leading-7 text-slate-700">
-          Choose the ingredients you want to avoid. Recommendations will hide menu items that include any selected
-          allergen in the estimated data.
-        </p>
+        <p className="text-sm font-semibold uppercase tracking-[0.18em] text-leaf-700">알레르기 입력</p>
+        <h2 className="mt-3 text-3xl font-bold text-slate-950 sm:text-4xl">알레르기 유발 재료 선택</h2>
+        <p className="mt-3 text-base leading-7 text-slate-700">알레르기가 있는 재료를 선택해 주세요.</p>
       </div>
 
       <div className="grid grid-cols-2 gap-3 rounded-lg border border-white/80 bg-white/82 p-4 shadow-soft backdrop-blur sm:grid-cols-3 lg:grid-cols-4">
